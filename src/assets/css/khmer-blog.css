@@ -1,0 +1,104 @@
+/* Khmer Blog Layout */
+.khmer-blog * {
+    box-sizing: border-box;
+    font-family: 'Kantumruy', 'Hanuman', serif;
+}
+
+.khmer-blog {
+    background: #f7f7f7;
+    padding: 60px 0;
+}
+
+.khmer-blog .container {
+    max-width: 1200px;
+}
+
+.khmer-blog .header h1 {
+    color: #e54b2c;
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.khmer-blog .header p {
+    color: #e54b2c;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.khmer-blog .menu {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 35px;
+    flex-wrap: wrap;
+}
+
+.khmer-blog .menu a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    padding-bottom: 5px;
+}
+
+.khmer-blog .menu a.active {
+    color: #e54b2c;
+    border-bottom: 2px solid #e54b2c;
+}
+
+.khmer-blog .blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.khmer-blog .card {
+    background: #fff;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.khmer-blog .card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.khmer-blog .card-content {
+    padding: 18px;
+}
+
+.khmer-blog .card-content h3 {
+    color: #e54b2c;
+    font-size: 18px;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.khmer-blog .card-content p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.khmer-blog .meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #999;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .khmer-blog .blog-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 575px) {
+    .khmer-blog .blog-grid {
+        grid-template-columns: 1fr;
+    }
+}
